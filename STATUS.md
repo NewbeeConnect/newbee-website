@@ -21,5 +21,6 @@ Newbee için tamamen İngilizce, tam ekran slayt kaydırmalı tanıtım sitesi (
 ## Sıradaki adımlar
 1. `develop` dalındaki 10/10 test ve belge güncellemelerini PR onayıyla `main` dalına birleştir.
 2. `newbeeapp.com` ve `download.newbeeapp.com` canlı yönlendirmelerini izlemeye devam et.
+3. PR #16 (`/sigorta` sigorta türü kutuları) bekliyor: önce Newbee PR #447 (yeni `interests` alanları ve veritabanı sütunu) birleşip yayına çıkmalı, yoksa seçilen türler kaybolur. PR'daki "1 yıl ücretsiz etkinlik" hediyesi §48b VAG açısından Allianz acentesiyle teyit edilmeli.
 
-Son güncelleme: 2026-10-28
+Son güncelleme: 2026-12-01
